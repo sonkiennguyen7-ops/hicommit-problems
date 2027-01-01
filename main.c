@@ -3,8 +3,8 @@ unsigned int tong (int n);
 int main() 
 {
   unsigned int a, b;
-  scanf("%d %d", &a ,&b);
-  printf("%d %d", tong(a) , tong(b));
+  scanf("%u %u", &a ,&b);
+  printf("%u %u", tong(a) , tong(b));
   return 0;
 }
 unsigned int tong (int n)
