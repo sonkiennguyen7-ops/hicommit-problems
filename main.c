@@ -17,14 +17,9 @@ int max2(int a, int b)
     max = a;
     return max;
   }
-  else if (a<b)
-  {
-    max = b;
-    return max;
-  }
   else
   {
-  	max = a;
+  	max = b;
     return max;
   }
 }
