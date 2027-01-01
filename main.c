@@ -1,16 +1,17 @@
 #include <stdio.h>
 int max2(int a, int b);
-int max3(int a, int b, int c);
+void max3(int a, int b, int c);
 int main() 
 {
-  max2(a,b);
+  int a, b, c;
+  scanf("%d %d %d",&a, &b, &c);
   max3(a,b,c);
   return 0;
 }
 int max2(int a, int b)
 {
   int max = 0;
-  scanf("%d %d", &a, &b);
+  
   if(a > b)
   {
     max = a;
@@ -23,25 +24,26 @@ int max2(int a, int b)
   }
   else
   {
-    return a;
+  	max = a;
+    return max;
   }
 }
-int max3(int a, int b, int c)
+void max3(int a, int b, int c)
 {
-  int max=max2();
-  scanf("%d", &c);
-  if (max2>c)
+  int max;
+  
+  if (max>c)
   {
-    max = max2;
-    return max;
+    
+    printf("%d", max);
   }
   else if(max2<c)
   {
     max = c;
-    return max;
+    printf("%d", max);
   }
   else 
   {
-    return c;
+    printf("%d",c);
   }
 }
