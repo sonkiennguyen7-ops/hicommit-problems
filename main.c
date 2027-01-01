@@ -9,7 +9,6 @@ int main()
 }
 unsigned int tong (int n)
 {
-  int n;
   int s=0;
   while (n>0)
     {
