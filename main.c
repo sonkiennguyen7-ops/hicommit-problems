@@ -1,9 +1,11 @@
 #include <stdio.h>
 int  ktrasnt (int n);
+void insnt(int n);
 int main() 
 {
   int n;
-  ktrasnt(n);
+  scanf("%d",&n);
+  insnt(n);
   return 0;
 }
 int  ktrasnt (int n)
@@ -11,10 +13,10 @@ int  ktrasnt (int n)
   int i;
   int j;
   int souoc=0;
-  scanf("%d",&n);
+  
   for(i=2;i<=n;i++)
     {
-      for(j=1;j<=i;J++)
+      for(j=1;j<=i;j++)
         {
           if(n%i==0)
           {
@@ -30,4 +32,21 @@ int  ktrasnt (int n)
   {
     return 0;
   }
+}
+void insnt(int n)
+{
+  int i;
+  int insnt=0;
+  for(i=0;i<=n;i++)
+    {
+      if (ktrasnt(i)==1)
+      {
+        printf("%d",i);
+        insnt=1;
+      }
+      else 
+      {
+        printf("0");
+      }
+    }
 }
