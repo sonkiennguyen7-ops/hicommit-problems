@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-int isprime(int n);
-void printprimes(int n);
+int isPrime(int x);
+void printPrimes(int n);
 
 int main()
 {
@@ -9,24 +9,24 @@ int main()
 
     scanf("%d", &n);
 
-    printprimes(n);
+    printPrimes(n);
 
     return 0;
 }
 
-int isprime(int n)
+int isPrime(int x)
 {
     int i;
     int souoc = 0;
 
-    if (n < 2)
+    if (x < 2)
     {
         return 0;
     }
 
-    for (i = 1; i <= n; i++)
+    for (i = 1; i <= x; i++)
     {
-        if (n % i == 0)
+        if (x % i == 0)
         {
             souoc++;
         }
@@ -42,16 +42,21 @@ int isprime(int n)
     }
 }
 
-void printprimes(int n)
+void printPrimes(int n)
 {
     int i;
     int cacsnt = 0;
 
     for (i = 2; i <= n; i++)
     {
-        if (isprime(i) == 1)
+        if (isPrime(i) == 1)
         {
-            printf("%d ", i);
+            if (cacsnt == 1)
+            {
+                printf(" ");
+            }
+
+            printf("%d", i);
             cacsnt = 1;
         }
     }
