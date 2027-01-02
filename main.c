@@ -9,7 +9,7 @@ int main()
 
     scanf("%d", &n);
 
-    insnt(n);
+    printprimes(n);
 
     return 0;
 }
