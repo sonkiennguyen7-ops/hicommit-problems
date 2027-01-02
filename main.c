@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int ktrasnt(int x);
+int ktrasnt(int n);
 void insnt(int n);
 
 int main()
