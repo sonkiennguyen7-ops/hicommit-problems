@@ -44,7 +44,7 @@ void insnt(int n)
         printf("%d",i);
         insnt=1;
       }
-      if (ktrasnt(i)=0)
+      if (ktrasnt(i)==0)
       {
         printf("0");
       }
