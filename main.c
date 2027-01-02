@@ -13,6 +13,10 @@ int  ktrasnt (int n)
   int i;
   int j;
   int souoc=0;
+  if(n<2)
+  {
+    return 0;
+  }
   
   for(i=2;i<=n;i++)
     {
