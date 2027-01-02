@@ -6,8 +6,11 @@ void insnt(int n);
 int main()
 {
     int n;
+
     scanf("%d", &n);
+
     insnt(n);
+
     return 0;
 }
 
