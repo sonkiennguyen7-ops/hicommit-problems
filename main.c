@@ -38,15 +38,15 @@ int  ktrasnt (int n)
 void insnt(int n)
 {
   int i;
-  int insnt=0;
-  for(i=0;i<=n;i++)
+  int cacsnt = 0;
+  for(i=1;i<=n;i++)
     {
-      if (ktrasnt(i)==1)
+      if (ktrasnt(i) == 1)
       {
         printf("%d",i);
-        insnt=1;
+        cacsnt = 1;
       }
-      if (ktrasnt(i)==0)
+      if (ktrasnt(i) == 0)
       {
         printf("0");
       }
