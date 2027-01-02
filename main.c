@@ -20,13 +20,12 @@ int  ktrasnt (int n)
   
   for(i=2;i<=n;i++)
     {
-      for(j=1;j<=i;j++)
-        {
+      
           if(n%i==0)
           {
             souoc++;
           }
-        }
+        
     }
   if (souoc == 2)
   {
