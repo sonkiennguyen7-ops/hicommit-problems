@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-int ktrasnt(int n);
-void insnt(int n);
+int isprime(int n);
+void printprimes(int n);
 
 int main()
 {
@@ -14,7 +14,7 @@ int main()
     return 0;
 }
 
-int ktrasnt(int n)
+int isprime(int n)
 {
     int i;
     int souoc = 0;
@@ -42,14 +42,14 @@ int ktrasnt(int n)
     }
 }
 
-void insnt(int n)
+void printprimes(int n)
 {
     int i;
     int cacsnt = 0;
 
     for (i = 2; i <= n; i++)
     {
-        if (ktrasnt(i) == 1)
+        if (isprime(i) == 1)
         {
             printf("%d ", i);
             cacsnt = 1;
